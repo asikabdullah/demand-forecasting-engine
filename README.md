@@ -1,7 +1,9 @@
 # Dynamic Pricing & Demand Forecasting Engine
 
 [![CI](https://github.com/asikabdullah/demand-forecasting-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/asikabdullah/demand-forecasting-engine/actions/workflows/ci.yml)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://asik-retail-forecast.streamlit.app/)
+
+**Live Interactive Dashboard:** https://asik-retail-forecast.streamlit.app/
 
 An end-to-end **Demand Forecasting, Dynamic Pricing & MLOps Drift Monitoring** platform built with **LightGBM** (multi-quantile P10/P50/P90), **Prophet**, **FastAPI**, and an interactive **Streamlit + Plotly** dashboard.
 
