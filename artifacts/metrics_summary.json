@@ -1,0 +1,233 @@
+{
+  "20725": {
+    "sku_name": "Lunch Bag Red Retrospot",
+    "dataset_label": "uci_real",
+    "estimated_elasticity": -0.774,
+    "metrics": {
+      "lightgbm": {
+        "mae": 31.4,
+        "rmse": 50.76,
+        "mape_pct": 72.18,
+        "wape_pct": 54.6
+      },
+      "prophet": {
+        "mae": 27.62,
+        "rmse": 41.56,
+        "mape_pct": 51.46,
+        "wape_pct": 48.04
+      },
+      "ensemble": {
+        "mae": 28.88,
+        "rmse": 45.19,
+        "mape_pct": 62.21,
+        "wape_pct": 50.23
+      },
+      "prophet_backend": "prophet",
+      "holdout_days": 30
+    },
+    "feature_importances": [
+      {
+        "feature": "temperature_c",
+        "importance": 0.0748
+      },
+      {
+        "feature": "lag_1",
+        "importance": 0.0743
+      },
+      {
+        "feature": "lag_14",
+        "importance": 0.0694
+      },
+      {
+        "feature": "lag_28",
+        "importance": 0.0654
+      },
+      {
+        "feature": "price",
+        "importance": 0.0647
+      },
+      {
+        "feature": "roll_mean_14",
+        "importance": 0.0617
+      },
+      {
+        "feature": "roll_mean_28",
+        "importance": 0.0572
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.0558
+      },
+      {
+        "feature": "roll_mean_7",
+        "importance": 0.0556
+      },
+      {
+        "feature": "roll_std_7",
+        "importance": 0.0554
+      },
+      {
+        "feature": "doy_cos",
+        "importance": 0.0521
+      },
+      {
+        "feature": "doy_sin",
+        "importance": 0.0481
+      }
+    ]
+  },
+  "85099B": {
+    "sku_name": "Jumbo Bag Red Retrospot",
+    "dataset_label": "uci_real",
+    "estimated_elasticity": -2.951,
+    "metrics": {
+      "lightgbm": {
+        "mae": 60.64,
+        "rmse": 93.47,
+        "mape_pct": 79.66,
+        "wape_pct": 56.39
+      },
+      "prophet": {
+        "mae": 123.47,
+        "rmse": 143.15,
+        "mape_pct": 247.69,
+        "wape_pct": 114.82
+      },
+      "ensemble": {
+        "mae": 67.93,
+        "rmse": 91.61,
+        "mape_pct": 126.27,
+        "wape_pct": 63.17
+      },
+      "prophet_backend": "prophet",
+      "holdout_days": 30
+    },
+    "feature_importances": [
+      {
+        "feature": "roll_mean_7",
+        "importance": 0.079
+      },
+      {
+        "feature": "lag_1",
+        "importance": 0.0781
+      },
+      {
+        "feature": "lag_14",
+        "importance": 0.0766
+      },
+      {
+        "feature": "price",
+        "importance": 0.0762
+      },
+      {
+        "feature": "lag_28",
+        "importance": 0.076
+      },
+      {
+        "feature": "roll_std_7",
+        "importance": 0.0635
+      },
+      {
+        "feature": "doy_sin",
+        "importance": 0.0589
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.0551
+      },
+      {
+        "feature": "discount_pct",
+        "importance": 0.0514
+      },
+      {
+        "feature": "dom",
+        "importance": 0.051
+      },
+      {
+        "feature": "roll_mean_14",
+        "importance": 0.0488
+      },
+      {
+        "feature": "roll_mean_28",
+        "importance": 0.0477
+      }
+    ]
+  },
+  "85123A": {
+    "sku_name": "White Hanging Heart T-Light Holder",
+    "dataset_label": "uci_real",
+    "estimated_elasticity": -4.0,
+    "metrics": {
+      "lightgbm": {
+        "mae": 66.18,
+        "rmse": 100.25,
+        "mape_pct": 132.73,
+        "wape_pct": 51.37
+      },
+      "prophet": {
+        "mae": 91.96,
+        "rmse": 117.75,
+        "mape_pct": 293.41,
+        "wape_pct": 71.38
+      },
+      "ensemble": {
+        "mae": 70.95,
+        "rmse": 98.35,
+        "mape_pct": 185.5,
+        "wape_pct": 55.07
+      },
+      "prophet_backend": "prophet",
+      "holdout_days": 30
+    },
+    "feature_importances": [
+      {
+        "feature": "price",
+        "importance": 0.1038
+      },
+      {
+        "feature": "lag_28",
+        "importance": 0.0808
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.0691
+      },
+      {
+        "feature": "temperature_c",
+        "importance": 0.061
+      },
+      {
+        "feature": "lag_1",
+        "importance": 0.0601
+      },
+      {
+        "feature": "roll_mean_7",
+        "importance": 0.0594
+      },
+      {
+        "feature": "roll_mean_28",
+        "importance": 0.0584
+      },
+      {
+        "feature": "roll_mean_14",
+        "importance": 0.0573
+      },
+      {
+        "feature": "lag_14",
+        "importance": 0.057
+      },
+      {
+        "feature": "roll_std_7",
+        "importance": 0.0547
+      },
+      {
+        "feature": "dom",
+        "importance": 0.0538
+      },
+      {
+        "feature": "doy_sin",
+        "importance": 0.0409
+      }
+    ]
+  }
+}
