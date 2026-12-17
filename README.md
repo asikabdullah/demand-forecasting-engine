@@ -1,6 +1,6 @@
 # Dynamic Pricing & Demand Forecasting Engine
 
-[![CI](https://github.com/YOUR_USERNAME/demand-forecasting-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/demand-forecasting-engine/actions/workflows/ci.yml)
+[![CI](https://github.com/asikabdullah/demand-forecasting-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/asikabdullah/demand-forecasting-engine/actions/workflows/ci.yml)
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
 
 An end-to-end **Demand Forecasting, Dynamic Pricing & MLOps Drift Monitoring** platform built with **LightGBM** (multi-quantile P10/P50/P90), **Prophet**, **FastAPI**, and an interactive **Streamlit + Plotly** dashboard.
@@ -59,7 +59,7 @@ Trained by default on **real-world UK retail transactions** ([UCI Online Retail 
 
 ### Local Python Setup
 ```powershell
-git clone https://github.com/YOUR_USERNAME/demand-forecasting-engine.git
+git clone https://github.com/asikabdullah/demand-forecasting-engine.git
 cd demand-forecasting-engine
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
